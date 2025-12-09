@@ -203,7 +203,7 @@ class Quiz:
 gui = Tk()
 
 # set the size of the GUI Window
-gui.geometry("800x450")
+gui.geometry("800x550")
 
 # set the title of the Window
 gui.title("Quiz")
@@ -219,6 +219,16 @@ answer = (data[ 'answer'])
 
 # create an object of the Quiz Class.
 quiz = Quiz()
+
+# Developer credit (centered, above footer)
+developer_label = Label(gui, text="Developed by Manmohan Singh",
+                        font=("Arial", 12, "italic"), fg="black")
+developer_label.place(relx=0.5, rely=0.92, anchor="center")
+
+# Footer exactly at bottom
+footer = Label(gui, text="© 2025 Manmohan Singh | All Rights Reserved",
+               font=("Arial", 10, "italic"), fg="gray")
+footer.place(relx=0.5, rely=0.98, anchor="center")
 
 # Start the GUI
 gui.mainloop()
